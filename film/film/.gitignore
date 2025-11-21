@@ -1,0 +1,17 @@
+# .gitignore
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Scrapy
+*.json  # Exclut le fichier films.json généré
+*.csv
+
+# MacOS / Windows
+.DS_Store
+Thumbs.db
